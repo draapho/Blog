@@ -1,5 +1,5 @@
 ---
-title: 金圣叹推背图综合分析之国共
+title: 推背重易-金圣叹推背图综合分析之国共
 date: 2026-07-11
 categories: prophecy
 tags: [prophecy]
@@ -12,19 +12,19 @@ description: 金圣叹推背图综合分析之国共, 第三七到第四三象.
 
 # 总览
 
-- [金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
-- [金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
-- [金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
-- [金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
-- [金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
-- [金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
-- [金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
-- [金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
-- [金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
-- [金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
-- [金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
-- [金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
-- [金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
+- [推背重易-金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
+- [推背重易-金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
+- [推背重易-金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
+- [推背重易-金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
+- [推背重易-金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
+- [推背重易-金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
+- [推背重易-金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
+- [推背重易-金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
+- [推背重易-金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
+- [推背重易-金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
+- [推背重易-金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
+- [推背重易-金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
+- [推背重易-金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
 
 
 
@@ -609,7 +609,7 @@ description: 金圣叹推背图综合分析之国共, 第三七到第四三象.
   - 从此不敢称雄长
     - 日本二战战败后, 不再拥有称霸东亚的实力和野心. 唯美国马首是瞻
   - 兵气全消运已终
-    - 美国占领日本之后, 在宪法层面禁止了日本使用武力, 不得拥有海陆空三军武装力量.
+    - 美国占领日本之后, 在宪法层面禁止了日本对外使用武力, 不得拥有海陆空三军武装力量.
     - "兵气全消": 《和平宪法》确实让日本暂时兵气全消. 但近几年日本一直在尝试正常化.
     - "运已终": 臣服于美国的日本, 怎么看都不是运终. 实现了脱亚入欧, 是一流的发达国家, 经济发达, 民生安定, 文化强盛, 只有武力被严格限制.
     - 结合谶和图推测, **日本会被美国默许再武装, 对抗甚至入侵中国. 后于中日辛亥之战中大败, 中国洗耻, 彻底终结日本脱亚入欧之国运. 再次被中国消去兵器, 解除武装, 重回中华文明圈.**
@@ -1081,6 +1081,10 @@ description: 金圣叹推背图综合分析之国共, 第三七到第四三象.
 - 综卦泽火革: 已日乃孚。元亨。利贞，悔亡。
   - *面对鼎新之格局, 如果处理不当, 内部便会有泽天夬之风险. 上下严重对立, 只能再度变革, 一决胜负*
   - 可应台湾岛内族群对立严重, 世代认知鸿沟等问题. 让岛内人民陷入前途未知的集体焦虑, 社会心理会呈现出: "终有一场大变革甚至冲突将要来临".
+
+
+
+-----
 
 
 

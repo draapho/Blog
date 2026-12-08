@@ -1,5 +1,5 @@
 ---
-title: 金圣叹推背图综合分析之唐朝
+title: 推背重易-金圣叹推背图综合分析之唐朝
 date: 2026-06-22
 categories: prophecy
 tags: [prophecy]
@@ -12,19 +12,19 @@ description: 金圣叹推背图综合分析之唐朝, 第二到第九象.
 
 # 总览
 
-- [金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
-- [金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
-- [金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
-- [金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
-- [金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
-- [金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
-- [金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
-- [金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
-- [金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
-- [金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
-- [金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
-- [金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
-- [金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
+- [推背重易-金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
+- [推背重易-金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
+- [推背重易-金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
+- [推背重易-金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
+- [推背重易-金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
+- [推背重易-金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
+- [推背重易-金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
+- [推背重易-金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
+- [推背重易-金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
+- [推背重易-金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
+- [推背重易-金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
+- [推背重易-金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
+- [推背重易-金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
 
 
 
@@ -1061,6 +1061,9 @@ description: 金圣叹推背图综合分析之唐朝, 第二到第九象.
   - 但是天火同人由九五之尊发起后, 他未必能全程掌控, 是有可能发展为群体非理性的失控状态.
   - 譬如毛泽东引导的"大跃进", 就是天火同人的典型事件. 再如各种狂热宗教, 德国纳粹, 都符合天火同人的气机特性.
 
+
+
+-----
 
 
 

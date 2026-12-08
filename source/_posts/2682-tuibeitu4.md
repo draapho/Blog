@@ -1,5 +1,5 @@
 ---
-title: 金圣叹推背图综合分析之宋朝
+title: 推背重易-金圣叹推背图综合分析之宋朝
 date: 2026-06-25
 categories: prophecy
 tags: [prophecy]
@@ -12,19 +12,19 @@ description: 金圣叹推背图综合分析之宋朝, 第十六到第二四象.
 
 # 总览
 
-- [金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
-- [金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
-- [金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
-- [金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
-- [金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
-- [金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
-- [金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
-- [金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
-- [金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
-- [金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
-- [金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
-- [金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
-- [金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
+- [推背重易-金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
+- [推背重易-金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
+- [推背重易-金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
+- [推背重易-金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
+- [推背重易-金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
+- [推背重易-金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
+- [推背重易-金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
+- [推背重易-金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
+- [推背重易-金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
+- [推背重易-金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
+- [推背重易-金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
+- [推背重易-金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
+- [推背重易-金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
 
 
 
@@ -1492,6 +1492,10 @@ description: 金圣叹推背图综合分析之宋朝, 第十六到第二四象.
   - 第二二象. "𩡫𩡫淼淼". 𩡫[几馬]. 形似"鳳". 可按字形解为, 凤马, 即能飞的马. 淼. 表示辽阔的水面.
   - 第二三象. "乾沈坤𪒫". 𪒫[黑僉]. "僉"表示全部, 众人. 或"僉事", 表示辅佐长官, 副职. 此处表示"全部"都"黑"了.
   - 第二五象. "燕巢捕䴰". 䴰[麥戈]. 可指麦麸, 糠屑等. "麥"的简体为"麦". 比喻蒙古像割麦一样迅速灭国扩张.
+
+
+
+-----
 
 
 

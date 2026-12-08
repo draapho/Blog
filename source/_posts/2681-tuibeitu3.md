@@ -1,5 +1,5 @@
 ---
-title: 金圣叹推背图综合分析之五代
+title: 推背重易-金圣叹推背图综合分析之五代
 date: 2026-06-23
 categories: prophecy
 tags: [prophecy]
@@ -12,19 +12,19 @@ description: 金圣叹推背图综合分析之五代, 第十到第十五象.
 
 # 总览
 
-- [金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
-- [金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
-- [金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
-- [金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
-- [金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
-- [金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
-- [金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
-- [金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
-- [金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
-- [金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
-- [金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
-- [金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
-- [金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
+- [推背重易-金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
+- [推背重易-金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
+- [推背重易-金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
+- [推背重易-金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
+- [推背重易-金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
+- [推背重易-金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
+- [推背重易-金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
+- [推背重易-金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
+- [推背重易-金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
+- [推背重易-金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
+- [推背重易-金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
+- [推背重易-金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
+- [推背重易-金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
 
 
 
@@ -794,6 +794,10 @@ description: 金圣叹推背图综合分析之五代, 第十到第十五象.
   - 卦辞爻辞映射的主要是周公出兵进军朝歌, 以及周公推行"分族离散"政策, 将朝歌殷民大规模迁出. 卦辞为战争动员, 周成王亲临阅兵. 初九爻辞为行军途中; 六二, 九三, 九四是行军途中, 某个下午经历了日食全过程, 九三爻辞还打了一仗. 六五为攻下朝歌, 斩首武庚, 瓦解三监. 上六为殷民被大规模迁出, 朝歌的破败之象.
   - 三监之乱日期, 根据"夏商周断代工程"被定为公元前1042年, 但并无最终定论. 而易经卦辞爻辞极大概率是西周周公旦时期成书, 对周国历史和治国经验进行了总结归纳, 便于后续的君王教育. 譬如晋卦可应卫康叔封的事迹; 地火明夷可应商纣王时期的晦暗; 大有卦为诸侯进献贡品; 坎卦为文王囚于羑(yǒu)里; 益卦应营建洛邑, 迁殷顽民的历史事件; 等等.
   - 如果承认易经爻辞含有真实历史纪录, 而非春秋笔法, 则三监之乱中, 西周出兵的时间点能精确定位到公元前1032年10月, 攻破朝歌就在公元前1032年11月14日当天或不久之后.
+
+
+
+-----
 
 
 

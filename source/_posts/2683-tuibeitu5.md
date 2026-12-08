@@ -1,5 +1,5 @@
 ---
-title: 金圣叹推背图综合分析之元朝
+title: 推背重易-金圣叹推背图综合分析之元朝
 date: 2026-07-05
 categories: prophecy
 tags: [prophecy]
@@ -12,19 +12,19 @@ description: 金圣叹推背图综合分析之元朝, 第二五到第二六象.
 
 # 总览
 
-- [金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
-- [金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
-- [金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
-- [金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
-- [金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
-- [金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
-- [金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
-- [金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
-- [金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
-- [金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
-- [金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
-- [金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
-- [金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
+- [推背重易-金圣叹推背图综合分析之始末](https://draapho.github.io/2026/06/21/2679-tuibeitu1/)
+- [推背重易-金圣叹推背图综合分析之唐朝](https://draapho.github.io/2026/06/22/2680-tuibeitu2/)
+- [推背重易-金圣叹推背图综合分析之五代](https://draapho.github.io/2026/06/23/2681-tuibeitu3/)
+- [推背重易-金圣叹推背图综合分析之宋朝](https://draapho.github.io/2026/06/25/2682-tuibeitu4/)
+- [推背重易-金圣叹推背图综合分析之元朝](https://draapho.github.io/2026/07/05/2683-tuibeitu5/)
+- [推背重易-金圣叹推背图综合分析之明朝](https://draapho.github.io/2026/07/06/2684-tuibeitu6/)
+- [推背重易-金圣叹推背图综合分析之清朝](https://draapho.github.io/2026/07/08/2685-tuibeitu7/)
+- [推背重易-金圣叹推背图综合分析之国共](https://draapho.github.io/2026/07/11/2686-tuibeitu8/)
+- [推背重易-金圣叹推背图综合分析之周成](https://draapho.github.io/2026/07/12/2687-tuibeitu9/)
+- [推背重易-金圣叹推背图综合分析之大化](https://draapho.github.io/2026/07/13/2688-tuibeitu10/)
+- [推背重易-金圣叹推背图综合分析之缺卦](https://draapho.github.io/2026/07/14/2689-tuibeitu11/)
+- [推背重易-金圣叹推背图整体结构的分析](https://draapho.github.io/2026/07/15/2690-tuibeitu12/)
+- [推背重易-金圣叹推背图象序占卜和随聊](https://draapho.github.io/2026/07/16/2691-tuibeitu13/)
 
 
 
@@ -282,6 +282,10 @@ description: 金圣叹推背图综合分析之元朝, 第二五到第二六象.
   - 巽为渗透, 蔓延. 正如白莲教, 红巾军以地下结社, 秘密宗教的形式在民间迅速渗透. 起义初期各支力量规模较小, 各自为战. 但凭借极强的民间流动性, 迅速在江淮, 湖广各地扎根. 利于投靠具备战略眼光的"大人".
 - 综卦艮为山: 艮其背，不获其身，行其庭，不见其人，无咎。
   - 1368年, 徐达攻克通州后, 兵临大都. 元顺帝果断率后妃, 太子开健德门北奔上都, 退回漠北草原, 保留了元朝宗室的余脉, 但内部贵族宗王之间的争斗与矛盾依然不断. 后续形成了明朝与北元南北对峙的格局.
+
+
+
+-----
 
 
 
